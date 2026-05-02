@@ -1,0 +1,30 @@
+{
+  "name": "label-analyzer",
+  "version": "1.0.0",
+  "description": "AI-powered skincare ingredient safety classifier using OCR and Claude API",
+  "main": "label_analyzer.ts",
+  "scripts": {
+    "start": "ts-node label_analyzer.ts",
+    "dev": "ts-node label_analyzer.ts --interactive",
+    "build": "tsc",
+    "lint": "eslint label_analyzer.ts"
+  },
+  "keywords": [
+    "skincare",
+    "ingredient-safety",
+    "ocr",
+    "anthropic",
+    "claude",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.4.0"
+  }
+}
